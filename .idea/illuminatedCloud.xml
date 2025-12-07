@@ -7,6 +7,7 @@
           <option name="connectionName" value="OOP" />
           <option name="connectionType" value="SFDX" />
           <option name="defaultModuleName" value="OOP" />
+          <option name="offlineSymbolTablePath" value="$PROJECT_DIR$/IlluminatedCloud/OOP/OfflineSymbolTable.zip" />
         </IlluminatedCloudConnection>
       </list>
     </option>
